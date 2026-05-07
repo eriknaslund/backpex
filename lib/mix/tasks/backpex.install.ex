@@ -93,6 +93,11 @@ if Code.ensure_loaded?(Igniter) and Code.ensure_loaded?(IgniterJs) do
       |> check_for_tailwind_forms_plugin()
     end
 
+    @impl Igniter.Mix.Task
+    def supports_umbrella?() do
+      false
+    end
+
     # Global configuration
 
     defp configure_pubsub_server(igniter) do
